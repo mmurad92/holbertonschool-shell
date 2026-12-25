@@ -1,2 +1,2 @@
 #!/bin/bash
-find . -type f -name "*.gif" -printf %fn | rev | cut -c5- | rev | sort -f
+find . -type f -name "*.gif" -printf %fn | rev | cut -c5- | LC_ALL=C rev | LC_ALL=C sort -f
